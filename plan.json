@@ -541,7 +541,24 @@
       "title": "4 × 3 min allure semi · 8 km",
       "detail": "20 min footing + 3 lignes droites. 4 × 3 min à 3:40-3:45/km, relâché, récup 2 min en trottinant. 10 min retour au calme. Pas de séance dure si la gêne au talon ou sous la fesse dépasse 3/10 au lever : footing lent à la place.",
       "food": "Féculents au déjeuner, banane ou pain + miel 1h30 avant. Dîner : féculents + 30 g de protéines. Pas de restriction aujourd’hui.",
-      "care": "🩹 Routine nerf le matin. Vitesse sur le plat, foulée courte et relâchée ; douleur > 3/10 → footing lent."
+      "care": "🩹 Routine nerf le matin. Vitesse sur le plat, foulée courte et relâchée ; douleur > 3/10 → footing lent.",
+      "session": {
+        "strava_ids": [
+          "21188432146"
+        ],
+        "sport": "Run",
+        "km": 9,
+        "time": "47:59",
+        "pace": "5:19/km",
+        "hr": 141,
+        "cadence": 165,
+        "dplus": 85,
+        "effort": 30,
+        "kcal": 614,
+        "summary": "Footing de 9 km à 5:19/km au lieu des 4 × 3 min allure semi : pas de fractionné. Cadence 165, à remonter. Si gêne, règle douleur > 3/10 : on garde la suite.",
+        "recovery": "Footing facile à midi : ce soir 30 g de protéines (poulet, œufs ou poisson) + légumes, féculents modérés (riz ou pain complet), grand verre d’eau."
+      },
+      "done": true
     },
     "2026-12-02": {
       "tag": "Kiné",
@@ -728,13 +745,15 @@
     },
     "2026-11-30": {
       "target_km": 30,
-      "done_km": 0,
+      "done_km": 9,
       "planned_km": {
         "2026-12-01": 8,
         "2026-12-03": 8,
         "2026-12-06": 14
       },
-      "daily_km": {},
+      "daily_km": {
+        "2026-12-01": 9
+      },
       "bike_km": 0,
       "swim_m": 0
     }
