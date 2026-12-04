@@ -585,7 +585,23 @@
       "title": "Natation technique · 1500 m",
       "detail": "300 m échauffement varié. 8 × 50 m éducatifs, récup 20 s. 4 × 100 m crawl souple, récup 30 s. 200 m pull-buoy. 200 m retour au calme.",
       "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
+      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min.",
+      "session": {
+        "strava_ids": [
+          "21228173491"
+        ],
+        "sport": "Run",
+        "km": 15,
+        "time": "1:16:56",
+        "pace": "5:07/km",
+        "hr": 150,
+        "cadence": 169,
+        "dplus": 98,
+        "effort": 81,
+        "kcal": 1027,
+        "summary": "15 km imprévus au lieu de la natation, dont ~4 km vifs (1 km en 3:59, 2 km en 4:17). Gros pic : dimanche sans course. Douleur > 3/10 → stop.",
+        "recovery": "Dîner dans l’heure : riz ou pâtes + 30 g de protéines (saumon, poulet ou 3 œufs), légumes, 500 ml d’eau. Pas de restriction ce soir."
+      }
     },
     "2026-12-05": {
       "tag": "Repos",
@@ -597,12 +613,12 @@
       "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
     },
     "2026-12-06": {
-      "tag": "Sortie longue",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "14 km en endurance fondamentale",
-      "detail": "Décharge : 5:05-5:25/km, sur le plat, en gardant de la réserve. Tu dois finir avec l’envie d’en faire plus.",
-      "food": "Petit-déj 2 h avant, de l’eau pendant. Féculents + 30 g de protéines dans l’heure après.",
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation ou vélo facile · 45 min",
+      "detail": "Avec les 15 km imprévus de vendredi, la semaine est déjà à 32,6 km : pas de sortie longue. 1500 m de crawl souple ou 45 min de vélo très facile.",
+      "food": "Journée normale : protéines à chaque repas (œufs, poulet, skyr), légumes, féculents modérés. Un kiwi pour le tendon.",
       "care": "🩹 Routine nerf le matin. Sortie longue sur le plat, pas de côtes ; douleur > 3/10 → raccourcis."
     }
   },
@@ -745,14 +761,15 @@
     },
     "2026-11-30": {
       "target_km": 30,
-      "done_km": 9,
+      "done_km": 32.6,
       "planned_km": {
         "2026-12-01": 8,
-        "2026-12-03": 8,
-        "2026-12-06": 14
+        "2026-12-03": 8
       },
       "daily_km": {
-        "2026-12-01": 9
+        "2026-12-01": 9,
+        "2026-12-03": 8.6,
+        "2026-12-04": 15
       },
       "bike_km": 0,
       "swim_m": 0
