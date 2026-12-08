@@ -620,6 +620,79 @@
       "detail": "Avec les 15 km imprévus de vendredi, la semaine est déjà à 32,6 km : pas de sortie longue. 1500 m de crawl souple ou 45 min de vélo très facile.",
       "food": "Journée normale : protéines à chaque repas (œufs, poulet, skyr), légumes, féculents modérés. Un kiwi pour le tendon.",
       "care": "🩹 Routine nerf le matin. Sortie longue sur le plat, pas de côtes ; douleur > 3/10 → raccourcis."
+    },
+    "2026-12-07": {
+      "tag": "Muscu",
+      "kind": "muscu",
+      "emoji": "🏋️",
+      "title": "Gainage + fessiers · 45 min",
+      "detail": "4 séries sur le hip thrust et le gainage, 3 sur le reste, +1 répétition si tout va bien. Pas de sauts ni de pliométrie, pas de soulevé de terre jambes tendues ni de fente profonde. Enregistre-la sur Strava.",
+      "food": "Collagène + kiwi 45 min avant. 30-40 g de protéines au repas d’après (poulet, œufs, skyr) + légumes, féculents modérés."
+    },
+    "2026-12-08": {
+      "tag": "Vitesse",
+      "kind": "hard",
+      "emoji": "⚡",
+      "title": "4 × 1000 m allure semi · 10 km",
+      "detail": "20 min footing + 3 lignes droites. 4 × 1000 m à 3:40-3:45/km sur le plat, foulée courte et relâchée, récup 2 min en trottinant. 10 min retour au calme. Pas plus vite que 3:38/km. Gêne au talon ou sous la fesse > 3/10 au lever : footing lent de 8 km à la place.",
+      "food": "Féculents au déjeuner, banane ou pain + miel 1h30 avant. Dîner : féculents + 30 g de protéines. Pas de restriction aujourd’hui.",
+      "session": {
+        "strava_ids": [
+          "21277755076"
+        ],
+        "sport": "Run",
+        "km": 15,
+        "time": "1:18:33",
+        "pace": "5:14/km",
+        "hr": 139,
+        "cadence": 169,
+        "dplus": 108,
+        "effort": 46,
+        "kcal": 997,
+        "summary": "15 km au lieu de 10 : 4 × 600 m à ~3:52/km (3:29 à 4:02) au lieu des 4 × 1000 m + tours de piste vifs. Jeudi 5 km, dimanche 15 km.",
+        "recovery": "Dîner ce soir : riz ou pâtes + 30 g de protéines (poulet, saumon ou 3 œufs), légumes, 500 ml d’eau. Pas de restriction après la vitesse."
+      },
+      "done": true
+    },
+    "2026-12-09": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "detail": "Pas de footing aujourd’hui : le lendemain de la vitesse, ton tendon récupère. Option 40 min de vélo facile. Demande au kiné son avis sur la fesse et si les exercices mis de côté peuvent revenir.",
+      "food": "Journée légère en féculents, protéines à chaque repas, grosse portion de légumes. Léger déficit possible."
+    },
+    "2026-12-10": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing très facile · 5 km",
+      "detail": "Avec les 15 km de mardi (5 de plus que prévu), on raccourcit : 5 km à 5:20-5:40/km sur le plat, sans lignes droites. Vise 172-175 pas/min. Gêne sous la fesse > 3/10 → marche.",
+      "food": "Déjeuner protéines + légumes + féculents modérés, un fruit. Footing court : pas besoin de collation avant, dîner léger riche en protéines."
+    },
+    "2026-12-11": {
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation technique · 1800 m",
+      "detail": "300 m échauffement. 8 × 50 m éducatifs, récup 20 s. 6 × 100 m crawl souple, récup 30 s. 300 m pull-buoy. 200 m retour au calme. Pas de course aujourd’hui, même si l’envie est là : enregistre la séance sur Strava.",
+      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim."
+    },
+    "2026-12-12": {
+      "tag": "Repos",
+      "kind": "rest",
+      "emoji": "😴",
+      "title": "Repos avant la sortie longue",
+      "detail": "Repos complet, ou 30 min de vélo très facile si tu as envie de bouger. Pas de course : garde le tendon frais pour dimanche.",
+      "food": "Dîner avec une portion normale de féculents (veille de sortie longue) + protéines. Hydrate-toi."
+    },
+    "2026-12-13": {
+      "tag": "Sortie longue",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Sortie longue · 15 km en endurance fondamentale",
+      "detail": "Avec les 15 km de mardi, on retire 1 km : 15 km à 5:00-5:20/km, sur le plat, sans côtes ni accélération finale. Jambes lourdes, gêne au talon ou sous la fesse → 12 km.",
+      "food": "Petit-déj 2 h avant, de l’eau pendant. Féculents + 30 g de protéines dans l’heure après."
     }
   },
   "quotes": [
@@ -770,6 +843,20 @@
         "2026-12-01": 9,
         "2026-12-03": 8.6,
         "2026-12-04": 15
+      },
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2026-12-07": {
+      "target_km": 35,
+      "done_km": 15,
+      "planned_km": {
+        "2026-12-08": 10,
+        "2026-12-10": 5,
+        "2026-12-13": 15
+      },
+      "daily_km": {
+        "2026-12-08": 15
       },
       "bike_km": 0,
       "swim_m": 0
