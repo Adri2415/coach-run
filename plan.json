@@ -660,7 +660,16 @@
       "emoji": "🩺",
       "title": "Kiné · pas de course",
       "detail": "Pas de footing aujourd’hui : le lendemain de la vitesse, ton tendon récupère. Option 40 min de vélo facile. Demande au kiné son avis sur la fesse et si les exercices mis de côté peuvent revenir.",
-      "food": "Journée légère en féculents, protéines à chaque repas, grosse portion de légumes. Léger déficit possible."
+      "food": "Journée légère en féculents, protéines à chaque repas, grosse portion de légumes. Léger déficit possible.",
+      "session": {
+        "strava_ids": [
+          "21284687641"
+        ],
+        "sport": "WeightTraining",
+        "time": "59:37",
+        "summary": "Muscu de 1 h ce midi : la séance de lundi rattrapée. Pas de course, donc la semaine ne change pas. Garde le footing de demain très facile, jambes lourdes = 4 km.",
+        "recovery": "Dîner : 30-40 g de protéines (poulet, saumon ou 3 œufs + skyr), légumes, petite portion de riz. Kiwi ou agrumes pour la vitamine C du tendon."
+      }
     },
     "2026-12-10": {
       "tag": "Footing",
@@ -856,7 +865,8 @@
         "2026-12-13": 15
       },
       "daily_km": {
-        "2026-12-08": 15
+        "2026-12-08": 15,
+        "2026-12-09": 0
       },
       "bike_km": 0,
       "swim_m": 0
