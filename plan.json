@@ -677,7 +677,24 @@
       "emoji": "🏃",
       "title": "Footing très facile · 5 km",
       "detail": "Avec les 15 km de mardi (5 de plus que prévu), on raccourcit : 5 km à 5:20-5:40/km sur le plat, sans lignes droites. Vise 172-175 pas/min. Gêne sous la fesse > 3/10 → marche.",
-      "food": "Déjeuner protéines + légumes + féculents modérés, un fruit. Footing court : pas besoin de collation avant, dîner léger riche en protéines."
+      "food": "Déjeuner protéines + légumes + féculents modérés, un fruit. Footing court : pas besoin de collation avant, dîner léger riche en protéines.",
+      "session": {
+        "strava_ids": [
+          "21296840415"
+        ],
+        "sport": "Run",
+        "km": 8,
+        "time": "42:16",
+        "pace": "5:16/km",
+        "hr": 154,
+        "cadence": 167,
+        "dplus": 98,
+        "effort": 54,
+        "kcal": 585,
+        "summary": "8 km à 5:16/km au lieu de 5 km plats : 3 de trop, avec D+ 98 m et FC 154. Cadence 167, raccourcis le pas. Dimanche passe à 12 km.",
+        "recovery": "Dîner : 30 g de protéines (poulet, saumon ou 3 œufs), légumes, petite portion de riz ou patate douce, 500 ml d’eau. Un kiwi pour le tendon."
+      },
+      "done": true
     },
     "2026-12-11": {
       "tag": "Natation",
@@ -699,9 +716,9 @@
       "tag": "Sortie longue",
       "kind": "run",
       "emoji": "🏃",
-      "title": "Sortie longue · 15 km en endurance fondamentale",
-      "detail": "Avec les 15 km de mardi, on retire 1 km : 15 km à 5:00-5:20/km, sur le plat, sans côtes ni accélération finale. Jambes lourdes, gêne au talon ou sous la fesse → 12 km.",
-      "food": "Petit-déj 2 h avant, de l’eau pendant. Féculents + 30 g de protéines dans l’heure après."
+      "title": "Sortie longue · 12 km en endurance fondamentale",
+      "detail": "Avec les 8 km de jeudi (3 de plus que prévu), on retire 3 km : 12 km à 5:00-5:20/km, sur le plat, sans côtes ni accélération finale. Jambes lourdes, gêne au talon ou sous la fesse → 10 km.",
+      "food": "Petit-déj 2 h avant (pain + miel, banane), de l’eau pendant. Féculents + 30 g de protéines dans l’heure après."
     }
   },
   "quotes": [
@@ -858,15 +875,16 @@
     },
     "2026-12-07": {
       "target_km": 35,
-      "done_km": 15,
+      "done_km": 23,
       "planned_km": {
         "2026-12-08": 10,
         "2026-12-10": 5,
-        "2026-12-13": 15
+        "2026-12-13": 12
       },
       "daily_km": {
         "2026-12-08": 15,
-        "2026-12-09": 0
+        "2026-12-09": 0,
+        "2026-12-10": 8
       },
       "bike_km": 0,
       "swim_m": 0
