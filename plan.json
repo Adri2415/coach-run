@@ -1,626 +1,8 @@
 {
-  "updated": "2026-11-10",
+  "updated": "2026-12-23",
   "page": "https://claude.ai/artifact/CeMCEbcdUuo3chzsc7Y2ey",
-  "note": "Règle tendon : douleur au lever > 3/10 → vélo ou natation à la place.",
+  "note": "Plan 1h22 relancé le 23 décembre (allure semi 3:53/km). Règle tendon : douleur au lever > 3/10 → vélo ou natation à la place.",
   "days": {
-    "2026-10-26": {
-      "tag": "Muscu",
-      "kind": "muscu",
-      "title": "Gainage + fessiers · 45 min",
-      "detail": "Même séance, +1 répétition par série ou un peu plus lourd sur le hip thrust et la montée sur marche. Copenhague 3×25 s.",
-      "food": "Collagène + kiwi 45 min avant. 30-40 g de protéines au repas d'après.",
-      "emoji": "🏋️",
-      "care": "🩹 Routine nerf matin et midi. Muscu : ni soulevé de terre jambes tendues ni fente profonde."
-    },
-    "2026-10-27": {
-      "tag": "Malade",
-      "kind": "rest",
-      "emoji": "🤒",
-      "title": "Malade · séance annulée",
-      "detail": "Pas de rattrapage : on reprend en douceur à partir de vendredi.",
-      "food": "Hydratation, bouillons, fruits riches en vitamine C, protéines à chaque repas. Pas de déficit calorique en étant malade.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-10-28": {
-      "tag": "Kiné",
-      "kind": "kine",
-      "title": "Kiné · option vélo/natation 45 min",
-      "detail": "Tout en facile, aucune course.",
-      "food": "Peu de féculents, protéines à chaque repas, beaucoup de légumes.",
-      "emoji": "🩺",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-10-29": {
-      "tag": "Malade",
-      "kind": "rest",
-      "emoji": "🤒",
-      "title": "Malade · séance annulée",
-      "detail": "Pas de rattrapage : on reprend en douceur à partir de vendredi.",
-      "food": "Hydratation, bouillons, fruits riches en vitamine C, protéines à chaque repas. Pas de déficit calorique en étant malade.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-10-30": {
-      "tag": "Footing",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "8 km facile · reprise après maladie",
-      "detail": "Allure 5:10-5:30/km, sans lignes droites. Tu dois pouvoir parler, FC sous 145. Fatigue anormale, FC qui grimpe ou fièvre → coupe et rentre en marchant.",
-      "food": "Journée normale, sans restriction : on relance l’organisme. Après : protéines + féculents modérés + légumes, 500 ml d’eau.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-10-31": {
-      "tag": "Footing",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "6 km très facile",
-      "detail": "Allure 5:15-5:35/km, terrain plat. Si tout va bien, 4 lignes droites relâchées de 15 s à la fin, sinon rien. Tendon ou fesse > 3/10 au lever → repos ou vélo facile.",
-      "food": "Veille de sortie longue : portion normale de féculents au dîner (riz, pâtes) + protéines. Hydrate-toi bien.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-11-01": {
-      "tag": "Sortie longue",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "13 km en endurance fondamentale",
-      "detail": "Allure 5:00-5:20/km, sur le plat, sans accélération finale : 3e jour de course d’affilée après la maladie. Si tu te sens très bien, tu peux aller jusqu’à 14 km, pas plus.",
-      "food": "Petit-déj 2 h avant, eau pendant. Féculents + 30 g de protéines dans l’heure après.",
-      "care": "🩹 Routine nerf le matin. Sortie longue sur le plat, pas de côtes ; douleur > 3/10 → raccourcis.",
-      "session": {
-        "strava_ids": [
-          "20816985850"
-        ],
-        "sport": "Run",
-        "km": 23,
-        "time": "2:03:33",
-        "pace": "5:22/km",
-        "cadence": 167,
-        "dplus": 148,
-        "effort": 8,
-        "kcal": 1701,
-        "summary": "23 km à 5:22/km au lieu des 13 prévus, 1re sortie depuis la maladie : gros écart. Cadence 167 (<168). Gêne Achille/fesse > 3/10 → repos demain.",
-        "recovery": "Déjeuner dans l’heure : riz ou pâtes + 30 g de protéines (poulet, œufs), 750 ml d’eau avec une pincée de sel. Pas de restriction ce soir."
-      },
-      "done": true
-    },
-    "2026-11-02": {
-      "tag": "Muscu",
-      "kind": "muscu",
-      "emoji": "🏋️",
-      "title": "Gainage + fessiers · 30 min allégée",
-      "detail": "23 km hier : 2 séries seulement, mêmes charges, sans montée sur marche si le tendon tire. Talon ou fesse > 3/10 au lever → repos complet et routine nerf.",
-      "food": "Collagène + kiwi 45 min avant. 30-40 g de protéines au repas d’après (poulet, œufs, skyr) + légumes, féculents modérés.",
-      "care": "🩹 Routine nerf matin et midi. Muscu : ni soulevé de terre jambes tendues ni fente profonde.",
-      "analysis": "23 km à 5:22/km hier au lieu des 5-6 km ou 13 km prévus, juste après la maladie, cadence 167 : gros écart, à absorber cette semaine.",
-      "motivation": "Hier tu as prouvé que le moteur est là. Cette semaine, on protège le tendon.",
-      "session": {
-        "strava_ids": [
-          "20831554678"
-        ],
-        "sport": "Ride",
-        "km": 9,
-        "time": "24:41",
-        "pace": "21,9 km/h",
-        "hr": 111,
-        "dplus": 58,
-        "effort": 4,
-        "kcal": 197,
-        "summary": "Vélo en ville ce matin : 9 km à 21,9 km/h, FC 111, tranquille. Muscu allégée pas encore enregistrée sur Strava : 2 séries, règle douleur > 3/10.",
-        "recovery": "Dîner léger riche en protéines : œufs ou poisson, légumes, petite portion de riz. Muscu faite ? Monte à 30-40 g de protéines (skyr, poulet)."
-      }
-    },
-    "2026-11-03": {
-      "tag": "Footing",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "Footing facile · 7 km (vitesse reportée)",
-      "detail": "Les 4 × 3 min sont reportés à mardi prochain : pas de qualité deux jours après 23 km imprévus. Allure 5:15-5:35/km, sur le plat. Douleur sous la fesse > 3/10 → marche et rentre.",
-      "food": "Déjeuner normal, une banane 1 h avant. Dîner : protéines + légumes + féculents modérés.",
-      "care": "🩹 Routine nerf le matin. Footing sur le plat, pas de côtes ; fesse > 3/10 → marche."
-    },
-    "2026-11-04": {
-      "tag": "Kiné",
-      "kind": "kine",
-      "emoji": "🩺",
-      "title": "Kiné · option 40 min de vélo facile",
-      "detail": "Raconte-lui les 23 km et la gêne d’après. Vélo seulement si les jambes sont fraîches.",
-      "food": "Journée légère en féculents, protéines à chaque repas, grosse portion de légumes. Léger déficit possible.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-11-05": {
-      "tag": "Footing",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "Footing facile · 7 km",
-      "detail": "Allure 5:10-5:30/km, en aisance respiratoire, sur le plat. Vise 172-175 pas/min : des pas un peu plus courts et plus rapides.",
-      "food": "Déjeuner protéines + légumes + féculents modérés, un fruit. Une banane 1 h avant si tu cours le soir.",
-      "care": "🩹 Routine nerf le matin. Footing sur le plat, pas de côtes ; fesse > 3/10 → marche."
-    },
-    "2026-11-06": {
-      "tag": "Natation",
-      "kind": "swim",
-      "emoji": "🏊",
-      "title": "Natation technique · 1500 m",
-      "detail": "300 m échauffement varié. 8 × 50 m éducatifs, récup 20 s. 4 × 100 m crawl souple, récup 30 s. 200 m pull-buoy. 200 m retour au calme.",
-      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-11-07": {
-      "tag": "Repos",
-      "kind": "rest",
-      "emoji": "😴",
-      "title": "Repos avant la sortie longue",
-      "detail": "Repos complet, ou 30 min de vélo très facile si tu as envie de bouger. Garde le tendon frais pour dimanche.",
-      "food": "Dîner avec une portion normale de féculents (veille de sortie longue) + protéines. Hydrate-toi.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min.",
-      "session": {
-        "strava_ids": [
-          "20893170962"
-        ],
-        "sport": "Run",
-        "km": 18,
-        "time": "1:39:08",
-        "pace": "5:30/km",
-        "hr": 140,
-        "cadence": 167,
-        "dplus": 113,
-        "effort": 49,
-        "kcal": 1242,
-        "summary": "18 km à 5:30/km au lieu du repos prévu : bonne aisance (FC 140) mais cadence 167 < 168. Dimanche : repos ou 30 min très facile, pas les 13 km. Douleur > 3/10 = stop.",
-        "recovery": "Déjeuner : riz ou pâtes + poulet/œufs (30 g de protéines), légumes, banane ; 500 ml d'eau + une pincée de sel. Dîner normal, pas de restriction."
-      }
-    },
-    "2026-11-08": {
-      "tag": "Sortie longue",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "13 km en endurance fondamentale",
-      "detail": "Allure 5:05-5:25/km, terrain plat, sans relances ni côtes, et 13 km veut dire 13 km cette fois. Jambes lourdes ou douleur → 10 km.",
-      "food": "Petit-déj 2 h avant, de l’eau pendant. Féculents + 30 g de protéines dans l’heure après.",
-      "care": "🩹 Routine nerf le matin. Sortie longue sur le plat, pas de côtes ; douleur > 3/10 → raccourcis.",
-      "session": {
-        "strava_ids": [
-          "20908140453"
-        ],
-        "sport": "Run",
-        "km": 20,
-        "time": "1:50:35",
-        "pace": "5:31/km",
-        "cadence": 167,
-        "dplus": 127,
-        "kcal": 1452,
-        "summary": "20 km à 5:31/km au lieu des 13 prévus, soit 38 km en 2 jours (cible semaine 27). Cadence 167 < 168. Tendon à surveiller demain matin : douleur > 3/10 = stop.",
-        "recovery": "Déjeuner dans l'heure : riz ou pâtes + poulet ou œufs (30 g de protéines), légumes, fruit ; 500 ml d'eau. Dîner normal avec féculents, pas de restriction."
-      },
-      "done": true
-    },
-    "2026-11-09": {
-      "tag": "Muscu",
-      "kind": "muscu",
-      "emoji": "🏋️",
-      "title": "Gainage + fessiers · 45 min · option 5 km facile",
-      "detail": "Option petite sortie : 5 km max, très facile et sur le plat, seulement si talon et fesse ≤ 3/10 au lever (sinon vélo). Ces km se retirent du footing de jeudi. Séance complète : 3 séries, mêmes charges qu’avant la maladie. Copenhague en version genou.",
-      "food": "Collagène + kiwi 45 min avant. 30-40 g de protéines au repas d’après (poulet, œufs, skyr) + légumes, féculents modérés.",
-      "care": "🩹 Routine nerf matin et midi. Muscu : ni soulevé de terre jambes tendues ni fente profonde.",
-      "session": {
-        "strava_ids": [
-          "20922782060"
-        ],
-        "sport": "Run",
-        "km": 7,
-        "time": "39:19",
-        "pace": "5:36/km",
-        "cadence": 165,
-        "dplus": 31,
-        "kcal": 518,
-        "summary": "7 km à 5:36/km (option 5 km max), hachés par 48 min d'arrêts. Cadence 165 < 168, muscu non enregistrée. Km à retirer de jeudi ; douleur > 3/10 = stop.",
-        "recovery": "Dîner : poulet, poisson ou œufs (30 g de protéines), légumes, petite portion de riz. Muscu faite ? Monte à 30-40 g et ajoute un kiwi pour le tendon."
-      }
-    },
-    "2026-11-10": {
-      "tag": "Repos",
-      "kind": "rest",
-      "emoji": "😴",
-      "title": "Repos · pas de vitesse cette semaine",
-      "detail": "Pas de course aujourd’hui : footing avec les copains demain. Vitesse suspendue jusqu’au kiné du mercredi 18 à cause des ischios. 30 min de vélo très facile possible si tu as envie de bouger.",
-      "food": "Journée légère en féculents, protéines à chaque repas, grosse portion de légumes. Léger déficit possible.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-11-11": {
-      "tag": "Footing",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "Footing avec les copains · ~10 km facile",
-      "detail": "Férié. Allure 5:05-5:25/km, en aisance respiratoire : ne te laisse pas embarquer par le groupe. Sur le plat, 172-175 pas/min. Fesse ou talon > 3/10 → tu raccourcis. Remplace le footing de jeudi.",
-      "food": "Petit-déj léger 1h30 avant (pain + miel, banane). Après : protéines + légumes, féculents modérés.",
-      "care": "🩹 Routine nerf le matin. Pas de côtes ni d’accélérations ; douleur > 3/10 → marche.",
-      "session": {
-        "strava_ids": [
-          "20944913208",
-          "20945915292"
-        ],
-        "sport": "Run",
-        "km": 9.2,
-        "time": "54:10",
-        "pace": "5:53/km",
-        "cadence": 162,
-        "dplus": 81,
-        "effort": 23,
-        "kcal": 659,
-        "summary": "9,2 km en 2 sorties (4,2 à 6:27 puis 5,0 à 5:25/km, FC 143) : volume OK mais cadence 162 < 168 et ~46 min d’arrêts. Fesse/talon > 3/10 → marche.",
-        "recovery": "Déjeuner : 30 g de protéines (poulet, œufs ou thon), légumes, riz ou pâtes complètes en portion modérée, grand verre d’eau."
-      },
-      "done": true
-    },
-    "2026-11-12": {
-      "tag": "Natation",
-      "kind": "swim",
-      "emoji": "🏊",
-      "title": "Natation technique · 1600 m",
-      "detail": "Déplacée de vendredi. 300 m échauffement. 8 × 50 m éducatifs, récup 20 s. 5 × 100 m crawl souple, récup 30 s. 200 m pull-buoy. 200 m retour au calme.",
-      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-11-13": {
-      "tag": "Vélo",
-      "kind": "bike",
-      "emoji": "🚴",
-      "title": "Vélo facile 40 min ou repos",
-      "detail": "Pédalage souple, sans forcer, pour faire tourner les jambes sans charger les ischios. Repos complet si la fesse tire.",
-      "food": "Journée légère en féculents, protéines à chaque repas, grosse portion de légumes. Léger déficit possible.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min.",
-      "session": {
-        "strava_ids": [
-          "20975369220",
-          "20973074348"
-        ],
-        "sport": "Ride",
-        "km": 21.6,
-        "time": "50:11",
-        "pace": "25.8 km/h",
-        "hr": 135,
-        "dplus": 146,
-        "effort": 29,
-        "kcal": 560,
-        "summary": "Vélo 21,6 km en 50 min (FC 135) conforme au programme, plus 3 km de footing à 5:20 le midi (cadence 162). Double séance : si la fesse tire > 3/10, repos demain.",
-        "recovery": "Ce soir : saumon ou poulet (30 g de protéines), riz ou patate douce en portion moyenne, légumes à volonté et 500 ml d'eau. Pas de restriction après 2 séances."
-      },
-      "done": true
-    },
-    "2026-11-14": {
-      "tag": "Repos",
-      "kind": "rest",
-      "emoji": "😴",
-      "title": "Repos avant la sortie longue",
-      "detail": "Repos complet, ou 30 min de vélo très facile si tu as envie de bouger. Garde le tendon frais pour dimanche.",
-      "food": "Dîner avec une portion normale de féculents (veille de sortie longue) + protéines. Hydrate-toi.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min.",
-      "session": {
-        "strava_ids": [
-          "20984728787"
-        ],
-        "sport": "Run",
-        "km": 10.3,
-        "time": "56:00",
-        "pace": "5:27/km",
-        "cadence": 164,
-        "dplus": 74,
-        "effort": 8,
-        "kcal": 722,
-        "summary": "10,3 km tranquille à 5:27/km au lieu du repos prévu, beaucoup d'arrêts (FC non captée). Cadence 164 < 168. Sortie longue demain : douleur > 3/10 = stop.",
-        "recovery": "Déjeuner : riz ou pâtes + poulet/œufs (30 g de protéines) + légumes, 500 ml d'eau. Ce soir, féculents normaux : veille de sortie longue."
-      }
-    },
-    "2026-11-15": {
-      "tag": "Footing",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "Footing très facile · 6 km",
-      "detail": "La sortie longue saute : avec les 10,3 km de samedi, tu es déjà à 29,5 km. 6 km à 5:15-5:35/km, sur le plat, 170+ pas/min : semaine à 35,5 km. Talon ou fesse > 3/10 → vélo facile.",
-      "food": "Journée normale sans grosse recharge : protéines à chaque repas (œufs, poulet, skyr), féculents modérés, légumes. Hydrate-toi.",
-      "care": "🩹 Routine nerf le matin. Sortie longue sur le plat, pas de côtes ; douleur > 3/10 → raccourcis."
-    },
-    "2026-11-16": {
-      "tag": "Muscu",
-      "kind": "muscu",
-      "emoji": "🏋️",
-      "title": "Gainage + fessiers · 45 min",
-      "detail": "3 séries, +1 répétition ou un peu plus lourd sur le hip thrust et la montée sur marche si tout va bien.",
-      "food": "Collagène + kiwi 45 min avant. 30-40 g de protéines au repas d’après (poulet, œufs, skyr) + légumes, féculents modérés.",
-      "care": "🩹 Routine nerf matin et midi. Muscu : ni soulevé de terre jambes tendues ni fente profonde.",
-      "session": {
-        "strava_ids": [
-          "21012393316"
-        ],
-        "sport": "Run",
-        "km": 12.5,
-        "time": "1:10:45",
-        "pace": "5:39/km",
-        "cadence": 165,
-        "dplus": 40,
-        "kcal": 927,
-        "summary": "12,5 km facile à 5:39/km au lieu de la muscu (FC non captée). Cadence 165 < 168. Semaine adaptée : pas de course mardi, dimanche à 12,5 km.",
-        "recovery": "Dîner : 30 g de protéines (poulet, œufs ou poisson) + légumes + riz ou patate douce en portion modérée, 500 ml d’eau. Muscu à caser demain."
-      }
-    },
-    "2026-11-17": {
-      "tag": "Repos",
-      "kind": "rest",
-      "emoji": "😴",
-      "title": "Pas de course · muscu de lundi si possible",
-      "detail": "Avec les 12,5 km imprévus de lundi, le footing de 9 km saute. Place la muscu (gainage + fessiers, 3 séries) si tu ne l’as pas faite, sinon repos ou 30 min de vélo très facile.",
-      "food": "Si muscu : collagène + kiwi 45 min avant, puis 30-40 g de protéines (poulet, œufs, skyr) + légumes. Sinon journée légère : protéines à chaque repas, féculents modérés.",
-      "care": "🩹 Routine nerf le matin. Footing sur le plat, pas de côtes ; fesse > 3/10 → marche."
-    },
-    "2026-11-18": {
-      "tag": "Kiné",
-      "kind": "kine",
-      "emoji": "🩺",
-      "title": "Kiné · option 40 min de vélo facile",
-      "detail": "Point sur le tendon, la fesse et les ischios. On décide avec le kiné de la reprise de la vitesse.",
-      "food": "Journée légère en féculents, protéines à chaque repas, grosse portion de légumes. Léger déficit possible.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min.",
-      "session": {
-        "strava_ids": [
-          "21036357349",
-          "21038664846"
-        ],
-        "sport": "Run",
-        "km": 6.7,
-        "time": "36:37",
-        "pace": "5:27/km",
-        "hr": 147,
-        "cadence": 168,
-        "dplus": 50,
-        "effort": 41,
-        "kcal": 472,
-        "summary": "Piste non prévue le jour du kiné : ~9 × 30 s à ~3:00/km, récup 1 min, FC max 191, + muscu 46 min le midi. Douleur > 3/10 → stop. Jeudi passe en repos.",
-        "recovery": "Dîner : riz ou pâtes + 30 g de protéines (poulet, saumon ou œufs) + légumes, un kiwi pour le tendon, 500 ml d’eau. Pas de restriction ce soir."
-      }
-    },
-    "2026-11-19": {
-      "tag": "Repos",
-      "kind": "rest",
-      "emoji": "😴",
-      "title": "Repos ou vélo très facile · 30-40 min",
-      "detail": "Avec la séance de piste imprévue de mercredi soir (9 × 30 s vite, FC max 191), le footing de 8 km saute : pas de course le lendemain d’une séance dure. Repos ou vélo très facile, et note la douleur au talon au lever.",
-      "food": "Journée légère en féculents, protéines à chaque repas (œufs, poulet, skyr), grosse portion de légumes, un kiwi pour le tendon. Léger déficit possible.",
-      "care": "🩹 Routine nerf le matin. Footing sur le plat, pas de côtes ; fesse > 3/10 → marche."
-    },
-    "2026-11-20": {
-      "tag": "Natation",
-      "kind": "swim",
-      "emoji": "🏊",
-      "title": "Natation technique · 1800 m",
-      "detail": "300 m échauffement. 8 × 50 m éducatifs, récup 20 s. 6 × 100 m crawl souple, récup 30 s. 300 m pull-buoy. 200 m retour au calme.",
-      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-11-21": {
-      "tag": "Repos",
-      "kind": "rest",
-      "emoji": "😴",
-      "title": "Repos avant la sortie longue",
-      "detail": "Repos complet, ou 30 min de vélo très facile si tu as envie de bouger. Garde le tendon frais pour dimanche.",
-      "food": "Dîner avec une portion normale de féculents (veille de sortie longue) + protéines. Hydrate-toi.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min.",
-      "session": {
-        "strava_ids": [
-          "21068230214",
-          "21073405381"
-        ],
-        "sport": "Run",
-        "km": 20,
-        "time": "2:10:16",
-        "pace": "6:30/km",
-        "hr": 125,
-        "cadence": 167,
-        "dplus": 108,
-        "effort": 33,
-        "kcal": 1367,
-        "summary": "20 km non prévus à 6:30/km (FC 125) + 27 km de vélo l’après-midi (1h03, 26 km/h). Cadence 167 < 168. Sortie longue de dimanche annulée : repos.",
-        "recovery": "Grosse journée (~3h10 d’effort) : dîner riz ou pâtes + 30-40 g de protéines (poulet, saumon), légumes, kiwi, 750 ml d’eau salée. Pas de restriction."
-      }
-    },
-    "2026-11-22": {
-      "tag": "Repos",
-      "kind": "rest",
-      "emoji": "😴",
-      "title": "Repos · option 30-40 min de vélo ou natation très facile",
-      "detail": "Avec les 20 km imprévus de samedi, la sortie longue de 12,5 km saute : la semaine est déjà à 39,2 km (objectif 33) et pas de course le lendemain d’une sortie de plus de 15 km. Note la douleur au talon et sous la fesse au lever.",
-      "food": "Journée de récupération : protéines à chaque repas (œufs, poulet, skyr), féculents en portion normale le midi, légumes et un kiwi pour le tendon. Hydrate-toi bien.",
-      "care": "🩹 Routine nerf le matin. Sortie longue sur le plat, pas de côtes ; douleur > 3/10 → raccourcis."
-    },
-    "2026-11-23": {
-      "tag": "Muscu",
-      "kind": "muscu",
-      "emoji": "🏋️",
-      "title": "Gainage + fessiers · 45 min",
-      "detail": "4 séries sur le hip thrust et le gainage, 3 sur le reste. Pas de sauts ni de pliométrie.",
-      "food": "Collagène + kiwi 45 min avant. 30-40 g de protéines au repas d’après (poulet, œufs, skyr) + légumes, féculents modérés.",
-      "care": "🩹 Routine nerf matin et midi. Muscu : ni soulevé de terre jambes tendues ni fente profonde."
-    },
-    "2026-11-24": {
-      "tag": "Vitesse",
-      "kind": "hard",
-      "emoji": "⚡",
-      "title": "4 × 1000 m allure semi · 10 km",
-      "detail": "20 min footing + 3 lignes droites. 4 × 1000 m à 3:40-3:45/km, récup 2 min en trottinant. 10 min retour au calme. Pas de séance dure si la gêne au talon ou sous la fesse dépasse 3/10 au lever : footing lent à la place.",
-      "food": "Féculents au déjeuner, banane ou pain + miel 1h30 avant. Dîner : féculents + 30 g de protéines. Pas de restriction aujourd’hui.",
-      "care": "🩹 Routine nerf le matin. Vitesse sur le plat, foulée courte et relâchée ; douleur > 3/10 → footing lent.",
-      "session": {
-        "strava_ids": [
-          "21112019367"
-        ],
-        "sport": "Run",
-        "km": 10,
-        "time": "50:00",
-        "pace": "4:59/km",
-        "cadence": 169,
-        "dplus": 109,
-        "kcal": 734,
-        "summary": "7 × 400 m à 3:19/km de moyenne (récup ~1 min) au lieu de 4 × 1000 m allure semi : plus vif que prévu, 10 km respectés. Cadence 169, tendon à surveiller demain.",
-        "recovery": "Dîner ce soir : riz ou pâtes + 30 g de protéines (poulet, saumon ou 3 œufs) + légumes, 500 ml d’eau. Un skyr au coucher si faim."
-      },
-      "done": true
-    },
-    "2026-11-25": {
-      "tag": "Kiné",
-      "kind": "kine",
-      "emoji": "🩺",
-      "title": "Kiné · option 40 min de vélo facile",
-      "detail": "Fais le point sur la charge : quatre footings cette semaine.",
-      "food": "Journée légère en féculents, protéines à chaque repas, grosse portion de légumes. Léger déficit possible.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min.",
-      "session": {
-        "strava_ids": [
-          "21119268884",
-          "21119265735",
-          "21119265713"
-        ],
-        "sport": "Run",
-        "km": 5.2,
-        "time": "28:02",
-        "pace": "5:23/km",
-        "hr": 119,
-        "cadence": 168,
-        "effort": 6,
-        "kcal": 309,
-        "summary": "Footing non prévu le jour du kiné : 5,2 km à 5:23/km (FC 119) + 0,6 km avant 57 min de renfo. Cadence 168, limite. Jeudi passe sans course.",
-        "recovery": "Dîner : poulet, poisson ou 3 œufs (30-40 g de protéines) + gros légumes, féculents modérés, un kiwi ou une orange pour le tendon."
-      }
-    },
-    "2026-11-26": {
-      "tag": "Repos",
-      "kind": "rest",
-      "emoji": "😴",
-      "title": "Repos ou vélo très facile · 30-40 min",
-      "detail": "Avec les 5,8 km imprévus de mercredi, le footing de 8 km saute : ça aurait fait trois jours de course d’affilée pour ton tendon. Repos ou vélo très facile, et note la douleur au talon au lever.",
-      "food": "Journée légère en féculents, protéines à chaque repas (œufs, poulet, skyr), grosse portion de légumes, un kiwi pour le tendon. Léger déficit possible.",
-      "care": "🩹 Routine nerf le matin. Footing sur le plat, pas de côtes ; fesse > 3/10 → marche."
-    },
-    "2026-11-27": {
-      "tag": "Natation",
-      "kind": "swim",
-      "emoji": "🏊",
-      "title": "Natation technique · 1800 m",
-      "detail": "300 m échauffement. 8 × 50 m éducatifs, récup 20 s. 6 × 100 m crawl souple, récup 30 s. 300 m pull-buoy. 200 m retour au calme.",
-      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-11-28": {
-      "tag": "Footing",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "Footing très facile · 5 km",
-      "detail": "Allure 5:20-5:40/km, sur le plat. Talon ou fesse > 3/10 → repos, sans rattrapage.",
-      "food": "Veille de sortie longue : portion normale de féculents au dîner + protéines, jamais de restriction. Hydrate-toi bien.",
-      "care": "🩹 Routine nerf le matin. Footing sur le plat, pas de côtes ; fesse > 3/10 → marche."
-    },
-    "2026-11-29": {
-      "tag": "Sortie longue",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "17 km en endurance fondamentale",
-      "detail": "Allure 5:00-5:20/km, sur le plat, sur des jambes qui ont couru la veille. Jambes lourdes ou douleur → 14 km.",
-      "food": "Petit-déj 2 h avant, de l’eau pendant. Féculents + 30 g de protéines dans l’heure après.",
-      "care": "🩹 Routine nerf le matin. Sortie longue sur le plat, pas de côtes ; douleur > 3/10 → raccourcis."
-    },
-    "2026-11-30": {
-      "tag": "Muscu",
-      "kind": "muscu",
-      "emoji": "🏋️",
-      "title": "Gainage + fessiers · 40 min",
-      "detail": "Semaine de décharge : 3 séries, mêmes charges que la semaine dernière, sans chercher à progresser.",
-      "food": "Collagène + kiwi 45 min avant. 30-40 g de protéines au repas d’après (poulet, œufs, skyr) + légumes, féculents modérés.",
-      "care": "🩹 Routine nerf matin et midi. Muscu : ni soulevé de terre jambes tendues ni fente profonde."
-    },
-    "2026-12-01": {
-      "tag": "Vitesse",
-      "kind": "hard",
-      "emoji": "⚡",
-      "title": "4 × 3 min allure semi · 8 km",
-      "detail": "20 min footing + 3 lignes droites. 4 × 3 min à 3:40-3:45/km, relâché, récup 2 min en trottinant. 10 min retour au calme. Pas de séance dure si la gêne au talon ou sous la fesse dépasse 3/10 au lever : footing lent à la place.",
-      "food": "Féculents au déjeuner, banane ou pain + miel 1h30 avant. Dîner : féculents + 30 g de protéines. Pas de restriction aujourd’hui.",
-      "care": "🩹 Routine nerf le matin. Vitesse sur le plat, foulée courte et relâchée ; douleur > 3/10 → footing lent.",
-      "session": {
-        "strava_ids": [
-          "21188432146"
-        ],
-        "sport": "Run",
-        "km": 9,
-        "time": "47:59",
-        "pace": "5:19/km",
-        "hr": 141,
-        "cadence": 165,
-        "dplus": 85,
-        "effort": 30,
-        "kcal": 614,
-        "summary": "Footing de 9 km à 5:19/km au lieu des 4 × 3 min allure semi : pas de fractionné. Cadence 165, à remonter. Si gêne, règle douleur > 3/10 : on garde la suite.",
-        "recovery": "Footing facile à midi : ce soir 30 g de protéines (poulet, œufs ou poisson) + légumes, féculents modérés (riz ou pain complet), grand verre d’eau."
-      },
-      "done": true
-    },
-    "2026-12-02": {
-      "tag": "Kiné",
-      "kind": "kine",
-      "emoji": "🩺",
-      "title": "Kiné · option 40 min de vélo facile",
-      "detail": "Bilan du mois : on décide ensemble si une deuxième séance de qualité est possible en décembre.",
-      "food": "Journée légère en féculents, protéines à chaque repas, grosse portion de légumes. Léger déficit possible.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-12-03": {
-      "tag": "Footing",
-      "kind": "run",
-      "emoji": "🏃",
-      "title": "Footing facile · 8 km",
-      "detail": "Allure 5:10-5:30/km, sur le plat. Vise 172-175 pas/min : des pas un peu plus courts et plus rapides.",
-      "food": "Déjeuner protéines + légumes + féculents modérés, un fruit. Une banane 1 h avant si tu cours le soir.",
-      "care": "🩹 Routine nerf le matin. Footing sur le plat, pas de côtes ; fesse > 3/10 → marche."
-    },
-    "2026-12-04": {
-      "tag": "Natation",
-      "kind": "swim",
-      "emoji": "🏊",
-      "title": "Natation technique · 1500 m",
-      "detail": "300 m échauffement varié. 8 × 50 m éducatifs, récup 20 s. 4 × 100 m crawl souple, récup 30 s. 200 m pull-buoy. 200 m retour au calme.",
-      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min.",
-      "session": {
-        "strava_ids": [
-          "21228173491"
-        ],
-        "sport": "Run",
-        "km": 15,
-        "time": "1:16:56",
-        "pace": "5:07/km",
-        "hr": 150,
-        "cadence": 169,
-        "dplus": 98,
-        "effort": 81,
-        "kcal": 1027,
-        "summary": "15 km imprévus au lieu de la natation, dont ~4 km vifs (1 km en 3:59, 2 km en 4:17). Gros pic : dimanche sans course. Douleur > 3/10 → stop.",
-        "recovery": "Dîner dans l’heure : riz ou pâtes + 30 g de protéines (saumon, poulet ou 3 œufs), légumes, 500 ml d’eau. Pas de restriction ce soir."
-      }
-    },
-    "2026-12-05": {
-      "tag": "Repos",
-      "kind": "rest",
-      "emoji": "😴",
-      "title": "Repos avant la sortie longue",
-      "detail": "Repos complet, ou 30 min de vélo très facile si tu as envie de bouger. Garde le tendon frais pour dimanche.",
-      "food": "Dîner avec une portion normale de féculents (veille de sortie longue) + protéines. Hydrate-toi.",
-      "care": "🩹 Glissements du nerf + ponts tenus, matin et midi. Lève-toi toutes les 30-45 min."
-    },
-    "2026-12-06": {
-      "tag": "Natation",
-      "kind": "swim",
-      "emoji": "🏊",
-      "title": "Natation ou vélo facile · 45 min",
-      "detail": "Avec les 15 km imprévus de vendredi, la semaine est déjà à 32,6 km : pas de sortie longue. 1500 m de crawl souple ou 45 min de vélo très facile.",
-      "food": "Journée normale : protéines à chaque repas (œufs, poulet, skyr), légumes, féculents modérés. Un kiwi pour le tendon.",
-      "care": "🩹 Routine nerf le matin. Sortie longue sur le plat, pas de côtes ; douleur > 3/10 → raccourcis."
-    },
     "2026-12-07": {
       "tag": "Muscu",
       "kind": "muscu",
@@ -719,18 +101,770 @@
       "title": "Sortie longue · 12 km en endurance fondamentale",
       "detail": "Avec les 8 km de jeudi (3 de plus que prévu), on retire 3 km : 12 km à 5:00-5:20/km, sur le plat, sans côtes ni accélération finale. Jambes lourdes, gêne au talon ou sous la fesse → 10 km.",
       "food": "Petit-déj 2 h avant (pain + miel, banane), de l’eau pendant. Féculents + 30 g de protéines dans l’heure après."
+    },
+    "2026-12-23": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "done": false,
+      "detail": "Nouveau plan lancé : objectif 1h22 au semi de Paris. Pas de course aujourd’hui ; après 13 jours sans courir, on reprend demain par un footing court. Dis au kiné que tu repars, et demande-lui son avis sur le talon et la fesse.",
+      "food": "Journée la plus légère de la semaine : protéines à chaque repas, grosse portion de légumes, féculents réduits. C’est le bon jour pour un léger déficit.",
+      "care": "🩹 Routine nerf matin et midi, lève-toi toutes les 30-45 min. Parle au kiné de la fesse.",
+      "analysis": "Aucune activité sur Strava depuis les 8 km du jeudi 10 décembre : 13 jours de pause. Nouveau plan lancé, objectif 1h22 au semi de Paris.",
+      "motivation": "J-74 : nouveau plan, nouvel objectif. 1h22, c’est 3:53 au kilo."
+    },
+    "2026-12-24": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing de reprise · 6 km",
+      "done": false,
+      "detail": "6 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Reprise après 13 jours sans courir : cours-le le matin, sans montre si tu veux, et arrête-toi si le talon tire. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Footing le matin. Au réveillon : profite, privilégie dinde, poisson ou fruits de mer, légumes, et vas-y doucement sur l’alcool. Pas de restriction.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2026-12-25": {
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation technique · 1500 m",
+      "done": false,
+      "detail": "Si la piscine est fermée (Noël) : 45 min de vélo facile ou une marche d’1 h. 300 m échauffement, 8 × 50 m éducatifs, 4 × 100 m crawl souple, 200 m pull-buoy, 200 m retour au calme.",
+      "food": "Repas de Noël : commence par les protéines et les légumes, une part de dessert sans culpabilité. Beaucoup d’eau.",
+      "care": "🩹 Routine nerf matin et midi. Le crawl ne charge ni le tendon ni la fesse."
+    },
+    "2026-12-26": {
+      "tag": "Repos",
+      "kind": "rest",
+      "emoji": "😴",
+      "title": "Repos avant la sortie longue",
+      "done": false,
+      "detail": "Repos complet, ou 30 min de vélo très facile si tu as envie de bouger. Pas de course : garde le tendon frais pour dimanche.",
+      "food": "Dîner avec une portion normale de féculents (veille de sortie longue) + protéines. Pas de déficit aujourd’hui, hydrate-toi.",
+      "care": "🩹 Routine nerf matin et midi, 6 min. Évite de rester assis longtemps."
+    },
+    "2026-12-27": {
+      "tag": "Sortie longue",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Sortie longue · 8 km",
+      "done": false,
+      "detail": "Pas encore une vraie sortie longue : 8 km à 5:00-5:25/km, sur le plat. Le but est de finir avec l’envie d’en faire plus. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj 2 h avant (pain + miel, banane), de l’eau pendant. Après : féculents + 30 g de protéines dans l’heure.",
+      "care": "🩹 Routine nerf avant de partir. Parcours plat, pas de côtes ; > 3/10 → raccourcis."
+    },
+    "2026-12-28": {
+      "tag": "Muscu",
+      "kind": "muscu",
+      "emoji": "🏋️",
+      "title": "Gainage + fessiers · 30 min",
+      "done": false,
+      "detail": "2 séries par exercice (hip thrust, montée sur marche basse, pont ischios tenu, dead bug, Pallof, planche Copenhague genou, bird dog). Pas de sauts, pas de soulevé de terre jambes tendues ni de fente profonde. Enregistre-la sur Strava. Reprise : 2 séries seulement cette semaine.",
+      "food": "Collagène (10-15 g) + kiwi 45 min avant. Au repas d’après : 30-40 g de protéines (poulet, œufs, skyr) + légumes, féculents modérés.",
+      "care": "🩹 Routine nerf matin et midi. Pas de fente profonde ni de soulevé jambes tendues."
+    },
+    "2026-12-29": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing + 4 lignes droites · 7 km",
+      "done": false,
+      "detail": "7 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Pas encore de fractionné : 7 km faciles puis 4 lignes droites de 80 m en accélérant progressivement, retour en marchant. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Protéines + légumes + féculents modérés, un fruit. Pas besoin de collation avant un footing de moins d’1 h.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2026-12-30": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "done": false,
+      "detail": "Pas de course : le lendemain de la séance du mardi, le tendon récupère. Option 30-40 min de vélo très facile.",
+      "food": "Journée la plus légère de la semaine : protéines à chaque repas, grosse portion de légumes, féculents réduits. C’est le bon jour pour un léger déficit.",
+      "care": "🩹 Routine nerf matin et midi, lève-toi toutes les 30-45 min. Parle au kiné de la fesse."
+    },
+    "2026-12-31": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing facile · 6 km",
+      "done": false,
+      "detail": "6 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Cours-le le matin, avant la soirée du réveillon. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Footing le matin. Ce soir : protéines et légumes d’abord, une ou deux coupes au maximum, un grand verre d’eau entre chaque verre.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-01-01": {
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation technique · 1500 m",
+      "done": false,
+      "detail": "Si la piscine est fermée (1er janvier) : 45 min de vélo facile. 300 m échauffement, 8 × 50 m éducatifs, 4 × 100 m crawl souple, 200 m pull-buoy, 200 m retour au calme.",
+      "food": "Lendemain de réveillon : beaucoup d’eau, fruits, protéines (œufs, poisson) et légumes. Repas léger le soir.",
+      "care": "🩹 Routine nerf matin et midi. Le crawl ne charge ni le tendon ni la fesse."
+    },
+    "2027-01-02": {
+      "tag": "Repos",
+      "kind": "rest",
+      "emoji": "😴",
+      "title": "Repos avant la sortie longue",
+      "done": false,
+      "detail": "Repos complet, ou 30 min de vélo très facile si tu as envie de bouger. Pas de course : garde le tendon frais pour dimanche.",
+      "food": "Dîner avec une portion normale de féculents (veille de sortie longue) + protéines. Pas de déficit aujourd’hui, hydrate-toi.",
+      "care": "🩹 Routine nerf matin et midi, 6 min. Évite de rester assis longtemps."
+    },
+    "2027-01-03": {
+      "tag": "Sortie longue",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Sortie longue · 10 km",
+      "done": false,
+      "detail": "10 km à 5:00-5:25/km, sur le plat, sans accélération finale. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj 2 h avant (pain + miel, banane), de l’eau pendant. Après : féculents + 30 g de protéines dans l’heure.",
+      "care": "🩹 Routine nerf avant de partir. Parcours plat, pas de côtes ; > 3/10 → raccourcis."
+    },
+    "2027-01-04": {
+      "tag": "Muscu",
+      "kind": "muscu",
+      "emoji": "🏋️",
+      "title": "Gainage + fessiers · 45 min",
+      "done": false,
+      "detail": "3 séries par exercice (hip thrust, montée sur marche basse, pont ischios tenu, dead bug, Pallof, planche Copenhague genou, bird dog). Pas de sauts, pas de soulevé de terre jambes tendues ni de fente profonde. Enregistre-la sur Strava.",
+      "food": "Collagène (10-15 g) + kiwi 45 min avant. Au repas d’après : 30-40 g de protéines (poulet, œufs, skyr) + légumes, féculents modérés.",
+      "care": "🩹 Routine nerf matin et midi. Pas de fente profonde ni de soulevé jambes tendues."
+    },
+    "2027-01-05": {
+      "tag": "Vitesse",
+      "kind": "hard",
+      "emoji": "⚡",
+      "title": "Fartlek 8 × 1 min · 8 km",
+      "done": false,
+      "detail": "Retour de l’intensité, en douceur : 2 km d’échauffement, puis 8 × 1 min vite (3:35-3:45/km, allure 10 km) avec 1 min de trot, 2 km retour au calme. Contrôlé, jamais à fond. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Féculents au déjeuner, banane ou pain + miel 1 h avant. Dîner : riz ou pâtes + 30 g de protéines + légumes. Pas de restriction aujourd’hui.",
+      "care": "🩹 Routine nerf le matin. Fractionné sur le plat, foulée courte et relâchée ; > 3/10 → footing lent."
+    },
+    "2027-01-06": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "done": false,
+      "detail": "Pas de course : le lendemain de la séance du mardi, le tendon récupère. Option 30-40 min de vélo très facile.",
+      "food": "Journée la plus légère de la semaine : protéines à chaque repas, grosse portion de légumes, féculents réduits. C’est le bon jour pour un léger déficit.",
+      "care": "🩹 Routine nerf matin et midi, lève-toi toutes les 30-45 min. Parle au kiné de la fesse."
+    },
+    "2027-01-07": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing facile · 7 km",
+      "done": false,
+      "detail": "7 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Protéines + légumes + féculents modérés, un fruit. Pas besoin de collation avant un footing de moins d’1 h.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-01-08": {
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation technique · 1600 m",
+      "done": false,
+      "detail": "300 m échauffement. 8 × 50 m éducatifs, récup 20 s. 5 × 100 m crawl souple, récup 30 s. 200 m pull-buoy. 200 m retour au calme.",
+      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
+      "care": "🩹 Routine nerf matin et midi. Le crawl ne charge ni le tendon ni la fesse."
+    },
+    "2027-01-09": {
+      "tag": "Repos",
+      "kind": "rest",
+      "emoji": "😴",
+      "title": "Repos avant la sortie longue",
+      "done": false,
+      "detail": "Repos complet, ou 30 min de vélo très facile si tu as envie de bouger. Pas de course : garde le tendon frais pour dimanche.",
+      "food": "Dîner avec une portion normale de féculents (veille de sortie longue) + protéines. Pas de déficit aujourd’hui, hydrate-toi.",
+      "care": "🩹 Routine nerf matin et midi, 6 min. Évite de rester assis longtemps."
+    },
+    "2027-01-10": {
+      "tag": "Sortie longue",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Sortie longue · 12 km",
+      "done": false,
+      "detail": "12 km à 5:00-5:25/km, sur le plat. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj 2 h avant (pain + miel, banane), de l’eau pendant. Après : féculents + 30 g de protéines dans l’heure.",
+      "care": "🩹 Routine nerf avant de partir. Parcours plat, pas de côtes ; > 3/10 → raccourcis."
+    },
+    "2027-01-11": {
+      "tag": "Muscu",
+      "kind": "muscu",
+      "emoji": "🏋️",
+      "title": "Gainage + fessiers · 45 min",
+      "done": false,
+      "detail": "3 séries par exercice (hip thrust, montée sur marche basse, pont ischios tenu, dead bug, Pallof, planche Copenhague genou, bird dog). Pas de sauts, pas de soulevé de terre jambes tendues ni de fente profonde. Enregistre-la sur Strava.",
+      "food": "Collagène (10-15 g) + kiwi 45 min avant. Au repas d’après : 30-40 g de protéines (poulet, œufs, skyr) + légumes, féculents modérés.",
+      "care": "🩹 Routine nerf matin et midi. Pas de fente profonde ni de soulevé jambes tendues."
+    },
+    "2027-01-12": {
+      "tag": "Vitesse",
+      "kind": "hard",
+      "emoji": "⚡",
+      "title": "5 × 1000 m allure semi · 9 km",
+      "done": false,
+      "detail": "2 km d’échauffement + 3 lignes droites. 5 × 1000 m à 3:50-3:55/km (allure 1h22), récup 1 min 30 en trottinant. 2 km retour au calme. Pas plus vite que 3:48/km : on apprend l’allure. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Féculents au déjeuner, banane ou pain + miel 1 h avant. Dîner : riz ou pâtes + 30 g de protéines + légumes. Pas de restriction aujourd’hui.",
+      "care": "🩹 Routine nerf le matin. Fractionné sur le plat, foulée courte et relâchée ; > 3/10 → footing lent."
+    },
+    "2027-01-13": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "done": false,
+      "detail": "Pas de course : le lendemain de la séance du mardi, le tendon récupère. Option 30-40 min de vélo très facile.",
+      "food": "Journée la plus légère de la semaine : protéines à chaque repas, grosse portion de légumes, féculents réduits. C’est le bon jour pour un léger déficit.",
+      "care": "🩹 Routine nerf matin et midi, lève-toi toutes les 30-45 min. Parle au kiné de la fesse."
+    },
+    "2027-01-14": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing facile · 6 km",
+      "done": false,
+      "detail": "6 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Protéines + légumes + féculents modérés, un fruit. Pas besoin de collation avant un footing de moins d’1 h.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-01-15": {
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation technique · 1800 m",
+      "done": false,
+      "detail": "300 m échauffement. 8 × 50 m éducatifs, récup 20 s. 6 × 100 m crawl souple, récup 30 s. 300 m pull-buoy. 200 m retour au calme.",
+      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
+      "care": "🩹 Routine nerf matin et midi. Le crawl ne charge ni le tendon ni la fesse."
+    },
+    "2027-01-16": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing court · 4 km très facile",
+      "done": false,
+      "detail": "4 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Footing court de veille de sortie longue, très facile (5:15-5:35/km), sans accélération. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj normal. Dîner avec une portion normale de féculents + protéines : demain, sortie longue. Pas de déficit aujourd’hui.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-01-17": {
+      "tag": "Sortie longue",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Sortie longue · 12 km",
+      "done": false,
+      "detail": "12 km à 5:00-5:25/km, sur le plat. Premier week-end à 4 sorties : si le tendon tire lundi matin, on revient à 3. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj 2 h avant (pain + miel, banane), de l’eau pendant. Après : féculents + 30 g de protéines dans l’heure.",
+      "care": "🩹 Routine nerf avant de partir. Parcours plat, pas de côtes ; > 3/10 → raccourcis."
+    },
+    "2027-01-18": {
+      "tag": "Muscu",
+      "kind": "muscu",
+      "emoji": "🏋️",
+      "title": "Gainage + fessiers · 45 min",
+      "done": false,
+      "detail": "3 séries par exercice (hip thrust, montée sur marche basse, pont ischios tenu, dead bug, Pallof, planche Copenhague genou, bird dog). Pas de sauts, pas de soulevé de terre jambes tendues ni de fente profonde. Enregistre-la sur Strava.",
+      "food": "Collagène (10-15 g) + kiwi 45 min avant. Au repas d’après : 30-40 g de protéines (poulet, œufs, skyr) + légumes, féculents modérés.",
+      "care": "🩹 Routine nerf matin et midi. Pas de fente profonde ni de soulevé jambes tendues."
+    },
+    "2027-01-19": {
+      "tag": "Vitesse",
+      "kind": "hard",
+      "emoji": "⚡",
+      "title": "3 × 2000 m allure semi · 10 km",
+      "done": false,
+      "detail": "2 km d’échauffement + 3 lignes droites. 3 × 2000 m à 3:50-3:55/km, récup 2 min en trottinant. 2 km retour au calme. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Féculents au déjeuner, banane ou pain + miel 1 h avant. Dîner : riz ou pâtes + 30 g de protéines + légumes. Pas de restriction aujourd’hui.",
+      "care": "🩹 Routine nerf le matin. Fractionné sur le plat, foulée courte et relâchée ; > 3/10 → footing lent."
+    },
+    "2027-01-20": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "done": false,
+      "detail": "Pas de course : le lendemain de la séance du mardi, le tendon récupère. Option 30-40 min de vélo très facile.",
+      "food": "Journée la plus légère de la semaine : protéines à chaque repas, grosse portion de légumes, féculents réduits. C’est le bon jour pour un léger déficit.",
+      "care": "🩹 Routine nerf matin et midi, lève-toi toutes les 30-45 min. Parle au kiné de la fesse."
+    },
+    "2027-01-21": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing facile · 7 km",
+      "done": false,
+      "detail": "7 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Protéines + légumes + féculents modérés, un fruit. Pas besoin de collation avant un footing de moins d’1 h.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-01-22": {
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation technique · 1800 m",
+      "done": false,
+      "detail": "300 m échauffement. 8 × 50 m éducatifs. 6 × 100 m crawl, les 2 derniers un peu plus vite, récup 30 s. 300 m pull-buoy. 200 m retour au calme.",
+      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
+      "care": "🩹 Routine nerf matin et midi. Le crawl ne charge ni le tendon ni la fesse."
+    },
+    "2027-01-23": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing court · 4 km très facile",
+      "done": false,
+      "detail": "4 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Footing court de veille de sortie longue, très facile (5:15-5:35/km), sans accélération. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj normal. Dîner avec une portion normale de féculents + protéines : demain, sortie longue. Pas de déficit aujourd’hui.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-01-24": {
+      "tag": "Sortie longue",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Sortie longue · 13 km",
+      "done": false,
+      "detail": "13 km à 5:00-5:25/km, sur le plat. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj 2 h avant (pain + miel, banane), de l’eau pendant. Après : féculents + 30 g de protéines dans l’heure.",
+      "care": "🩹 Routine nerf avant de partir. Parcours plat, pas de côtes ; > 3/10 → raccourcis."
+    },
+    "2027-01-25": {
+      "tag": "Muscu",
+      "kind": "muscu",
+      "emoji": "🏋️",
+      "title": "Gainage + fessiers · 45 min",
+      "done": false,
+      "detail": "3 séries par exercice (hip thrust, montée sur marche basse, pont ischios tenu, dead bug, Pallof, planche Copenhague genou, bird dog). Pas de sauts, pas de soulevé de terre jambes tendues ni de fente profonde. Enregistre-la sur Strava.",
+      "food": "Collagène (10-15 g) + kiwi 45 min avant. Au repas d’après : 30-40 g de protéines (poulet, œufs, skyr) + légumes, féculents modérés.",
+      "care": "🩹 Routine nerf matin et midi. Pas de fente profonde ni de soulevé jambes tendues."
+    },
+    "2027-01-26": {
+      "tag": "Vitesse",
+      "kind": "hard",
+      "emoji": "⚡",
+      "title": "8 × 400 m · 9 km",
+      "done": false,
+      "detail": "Semaine allégée. 2,5 km d’échauffement + 3 lignes droites. 8 × 400 m en 82-86 s (3:25-3:35/km), récup 1 min 15 en trottinant. 2,5 km retour au calme. Vite mais relâché. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Féculents au déjeuner, banane ou pain + miel 1 h avant. Dîner : riz ou pâtes + 30 g de protéines + légumes. Pas de restriction aujourd’hui.",
+      "care": "🩹 Routine nerf le matin. Fractionné sur le plat, foulée courte et relâchée ; > 3/10 → footing lent."
+    },
+    "2027-01-27": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "done": false,
+      "detail": "Pas de course : le lendemain de la séance du mardi, le tendon récupère. Option 30-40 min de vélo très facile.",
+      "food": "Journée la plus légère de la semaine : protéines à chaque repas, grosse portion de légumes, féculents réduits. C’est le bon jour pour un léger déficit.",
+      "care": "🩹 Routine nerf matin et midi, lève-toi toutes les 30-45 min. Parle au kiné de la fesse."
+    },
+    "2027-01-28": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing facile · 6 km",
+      "done": false,
+      "detail": "6 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Protéines + légumes + féculents modérés, un fruit. Pas besoin de collation avant un footing de moins d’1 h.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-01-29": {
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation technique · 1800 m",
+      "done": false,
+      "detail": "300 m échauffement. 8 × 50 m éducatifs. 6 × 100 m crawl souple. 300 m pull-buoy. 200 m retour au calme.",
+      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
+      "care": "🩹 Routine nerf matin et midi. Le crawl ne charge ni le tendon ni la fesse."
+    },
+    "2027-01-30": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing court · 4 km très facile",
+      "done": false,
+      "detail": "4 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Footing court de veille de sortie longue, très facile (5:15-5:35/km), sans accélération. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj normal. Dîner avec une portion normale de féculents + protéines : demain, sortie longue. Pas de déficit aujourd’hui.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-01-31": {
+      "tag": "Test 5 km",
+      "kind": "hard",
+      "emoji": "⚡",
+      "title": "Test 5 km chrono · 11 km",
+      "done": false,
+      "detail": "3 km d’échauffement + 3 lignes droites, 5 km à fond mais réguliers sur parcours plat (ou une course 5 km), 3 km retour au calme. Repère : 18:15 ou moins = 1h22 bien calé ; vers 17:45 = on pourra viser 1h20. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj 2 h avant (pain + miel, banane). Après : féculents + 30 g de protéines dans l’heure, et un vrai repas. Pas de restriction aujourd’hui.",
+      "care": "🩹 Routine nerf avant de partir. Parcours plat ; douleur > 3/10 → arrête le test."
+    },
+    "2027-02-01": {
+      "tag": "Muscu",
+      "kind": "muscu",
+      "emoji": "🏋️",
+      "title": "Gainage + fessiers · 45 min",
+      "done": false,
+      "detail": "4 séries par exercice (hip thrust, montée sur marche basse, pont ischios tenu, dead bug, Pallof, planche Copenhague genou, bird dog). Pas de sauts, pas de soulevé de terre jambes tendues ni de fente profonde. Enregistre-la sur Strava. 4 séries sur le hip thrust et le gainage, 3 sur le reste.",
+      "food": "Collagène (10-15 g) + kiwi 45 min avant. Au repas d’après : 30-40 g de protéines (poulet, œufs, skyr) + légumes, féculents modérés.",
+      "care": "🩹 Routine nerf matin et midi. Pas de fente profonde ni de soulevé jambes tendues."
+    },
+    "2027-02-02": {
+      "tag": "Vitesse",
+      "kind": "hard",
+      "emoji": "⚡",
+      "title": "4 × 2000 m allure semi · 11 km",
+      "done": false,
+      "detail": "2 km d’échauffement + 3 lignes droites. 4 × 2000 m à 3:50-3:53/km, récup 1 min 30. 1 km retour au calme. Allure à ajuster selon le test 5 km. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Féculents au déjeuner, banane ou pain + miel 1 h avant. Dîner : riz ou pâtes + 30 g de protéines + légumes. Pas de restriction aujourd’hui.",
+      "care": "🩹 Routine nerf le matin. Fractionné sur le plat, foulée courte et relâchée ; > 3/10 → footing lent."
+    },
+    "2027-02-03": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "done": false,
+      "detail": "Pas de course : le lendemain de la séance du mardi, le tendon récupère. Option 30-40 min de vélo très facile.",
+      "food": "Journée la plus légère de la semaine : protéines à chaque repas, grosse portion de légumes, féculents réduits. C’est le bon jour pour un léger déficit.",
+      "care": "🩹 Routine nerf matin et midi, lève-toi toutes les 30-45 min. Parle au kiné de la fesse."
+    },
+    "2027-02-04": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing facile · 8 km",
+      "done": false,
+      "detail": "8 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Protéines + légumes + féculents modérés, un fruit. Pas besoin de collation avant un footing de moins d’1 h.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-02-05": {
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation technique · 2000 m",
+      "done": false,
+      "detail": "300 m échauffement. 8 × 50 m éducatifs. 8 × 100 m crawl, récup 25 s. 300 m pull-buoy. 200 m retour au calme.",
+      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
+      "care": "🩹 Routine nerf matin et midi. Le crawl ne charge ni le tendon ni la fesse."
+    },
+    "2027-02-06": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing court · 4 km très facile",
+      "done": false,
+      "detail": "4 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Footing court de veille de sortie longue, très facile (5:15-5:35/km), sans accélération. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj normal. Dîner avec une portion normale de féculents + protéines : demain, sortie longue. Pas de déficit aujourd’hui.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-02-07": {
+      "tag": "Sortie longue",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Sortie longue · 14 km",
+      "done": false,
+      "detail": "11 km à 5:00-5:25/km, puis les 3 derniers km à 4:05-4:10/km, sans forcer. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj 2 h avant (pain + miel, banane), de l’eau pendant. Au-delà de 75 min, un gel ou 2-3 dattes à mi-parcours. Après : féculents + 30 g de protéines dans l’heure.",
+      "care": "🩹 Routine nerf avant de partir. Parcours plat, pas de côtes ; > 3/10 → raccourcis."
+    },
+    "2027-02-08": {
+      "tag": "Muscu",
+      "kind": "muscu",
+      "emoji": "🏋️",
+      "title": "Gainage + fessiers · 45 min",
+      "done": false,
+      "detail": "4 séries par exercice (hip thrust, montée sur marche basse, pont ischios tenu, dead bug, Pallof, planche Copenhague genou, bird dog). Pas de sauts, pas de soulevé de terre jambes tendues ni de fente profonde. Enregistre-la sur Strava. 4 séries sur le hip thrust et le gainage, 3 sur le reste.",
+      "food": "Collagène (10-15 g) + kiwi 45 min avant. Au repas d’après : 30-40 g de protéines (poulet, œufs, skyr) + légumes, féculents modérés.",
+      "care": "🩹 Routine nerf matin et midi. Pas de fente profonde ni de soulevé jambes tendues."
+    },
+    "2027-02-09": {
+      "tag": "Vitesse",
+      "kind": "hard",
+      "emoji": "⚡",
+      "title": "3 × 3000 m allure semi · 12 km",
+      "done": false,
+      "detail": "2 km d’échauffement + 3 lignes droites. 3 × 3000 m à 3:50-3:53/km, récup 2 min en trottinant. 1 km retour au calme. La séance clé du plan. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Féculents au déjeuner, banane ou pain + miel 1 h avant. Dîner : riz ou pâtes + 30 g de protéines + légumes. Pas de restriction aujourd’hui.",
+      "care": "🩹 Routine nerf le matin. Fractionné sur le plat, foulée courte et relâchée ; > 3/10 → footing lent."
+    },
+    "2027-02-10": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "done": false,
+      "detail": "Pas de course : le lendemain de la séance du mardi, le tendon récupère. Option 30-40 min de vélo très facile.",
+      "food": "Journée la plus légère de la semaine : protéines à chaque repas, grosse portion de légumes, féculents réduits. C’est le bon jour pour un léger déficit.",
+      "care": "🩹 Routine nerf matin et midi, lève-toi toutes les 30-45 min. Parle au kiné de la fesse."
+    },
+    "2027-02-11": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing facile · 8 km",
+      "done": false,
+      "detail": "8 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Protéines + légumes + féculents modérés, un fruit. Pas besoin de collation avant un footing de moins d’1 h.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-02-12": {
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation technique · 2000 m",
+      "done": false,
+      "detail": "300 m échauffement. 8 × 50 m éducatifs. 8 × 100 m crawl, récup 25 s. 300 m pull-buoy. 200 m retour au calme.",
+      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
+      "care": "🩹 Routine nerf matin et midi. Le crawl ne charge ni le tendon ni la fesse."
+    },
+    "2027-02-13": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing court · 5 km très facile",
+      "done": false,
+      "detail": "5 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Footing court de veille de sortie longue, très facile (5:15-5:35/km), sans accélération. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj normal. Dîner avec une portion normale de féculents + protéines : demain, sortie longue. Pas de déficit aujourd’hui.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-02-14": {
+      "tag": "Sortie longue",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Sortie longue · 15 km",
+      "done": false,
+      "detail": "15 km à 5:00-5:25/km, sur le plat, sans accélération finale (grosse séance mardi). Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj 2 h avant (pain + miel, banane), de l’eau pendant. Au-delà de 75 min, un gel ou 2-3 dattes à mi-parcours. Après : féculents + 30 g de protéines dans l’heure.",
+      "care": "🩹 Routine nerf avant de partir. Parcours plat, pas de côtes ; > 3/10 → raccourcis."
+    },
+    "2027-02-15": {
+      "tag": "Muscu",
+      "kind": "muscu",
+      "emoji": "🏋️",
+      "title": "Gainage + fessiers · 45 min",
+      "done": false,
+      "detail": "4 séries par exercice (hip thrust, montée sur marche basse, pont ischios tenu, dead bug, Pallof, planche Copenhague genou, bird dog). Pas de sauts, pas de soulevé de terre jambes tendues ni de fente profonde. Enregistre-la sur Strava. Dernière séance à 4 séries.",
+      "food": "Collagène (10-15 g) + kiwi 45 min avant. Au repas d’après : 30-40 g de protéines (poulet, œufs, skyr) + légumes, féculents modérés.",
+      "care": "🩹 Routine nerf matin et midi. Pas de fente profonde ni de soulevé jambes tendues."
+    },
+    "2027-02-16": {
+      "tag": "Vitesse",
+      "kind": "hard",
+      "emoji": "⚡",
+      "title": "6 × 1000 m seuil · 11 km",
+      "done": false,
+      "detail": "2 km d’échauffement + 3 lignes droites. 6 × 1000 m à 3:42-3:47/km, récup 1 min en trottinant. 3 km retour au calme. Un peu plus vite que l’allure semi, toujours relâché. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Féculents au déjeuner, banane ou pain + miel 1 h avant. Dîner : riz ou pâtes + 30 g de protéines + légumes. Pas de restriction aujourd’hui.",
+      "care": "🩹 Routine nerf le matin. Fractionné sur le plat, foulée courte et relâchée ; > 3/10 → footing lent."
+    },
+    "2027-02-17": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "done": false,
+      "detail": "Pas de course : le lendemain de la séance du mardi, le tendon récupère. Option 30-40 min de vélo très facile.",
+      "food": "Journée la plus légère de la semaine : protéines à chaque repas, grosse portion de légumes, féculents réduits. C’est le bon jour pour un léger déficit.",
+      "care": "🩹 Routine nerf matin et midi, lève-toi toutes les 30-45 min. Parle au kiné de la fesse."
+    },
+    "2027-02-18": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing facile · 8 km",
+      "done": false,
+      "detail": "8 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Protéines + légumes + féculents modérés, un fruit. Pas besoin de collation avant un footing de moins d’1 h.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-02-19": {
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation technique · 2000 m",
+      "done": false,
+      "detail": "300 m échauffement. 8 × 50 m éducatifs. 8 × 100 m crawl, récup 25 s. 300 m pull-buoy. 200 m retour au calme.",
+      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
+      "care": "🩹 Routine nerf matin et midi. Le crawl ne charge ni le tendon ni la fesse."
+    },
+    "2027-02-20": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing court · 5 km très facile",
+      "done": false,
+      "detail": "5 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Footing court de veille de sortie longue, très facile (5:15-5:35/km), sans accélération. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj normal. Dîner avec une portion normale de féculents + protéines : demain, sortie longue. Pas de déficit aujourd’hui.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-02-21": {
+      "tag": "Sortie longue",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Sortie longue · 18 km",
+      "done": false,
+      "detail": "La plus longue du plan : 5 km à 5:00-5:15/km, 4 km à 3:53/km, 2 km souples, 4 km à 3:53/km, 3 km retour au calme. Teste ton petit-déj et tes gels du jour J. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Répétition du jour J : même petit-déj que pour le semi, 3 h avant (pain blanc + miel + banane). Un gel avant le 2e bloc. Après : féculents + 30 g de protéines dans l’heure.",
+      "care": "🩹 Routine nerf avant de partir. Parcours plat, pas de côtes ; > 3/10 → raccourcis."
+    },
+    "2027-02-22": {
+      "tag": "Muscu",
+      "kind": "muscu",
+      "emoji": "🏋️",
+      "title": "Gainage + fessiers · 45 min",
+      "done": false,
+      "detail": "3 séries par exercice (hip thrust, montée sur marche basse, pont ischios tenu, dead bug, Pallof, planche Copenhague genou, bird dog). Pas de sauts, pas de soulevé de terre jambes tendues ni de fente profonde. Enregistre-la sur Strava. Affûtage : 3 séries, charges habituelles, pas d’exercice nouveau.",
+      "food": "Collagène (10-15 g) + kiwi 45 min avant. Au repas d’après : 30-40 g de protéines (poulet, œufs, skyr) + légumes, féculents modérés.",
+      "care": "🩹 Routine nerf matin et midi. Pas de fente profonde ni de soulevé jambes tendues."
+    },
+    "2027-02-23": {
+      "tag": "Vitesse",
+      "kind": "hard",
+      "emoji": "⚡",
+      "title": "2 × 4 km allure semi · 12 km",
+      "done": false,
+      "detail": "2 km d’échauffement + 3 lignes droites. 2 × 4 km à 3:52-3:53/km, récup 2 min en trottinant. Pas plus vite : c’est la répétition de l’allure du jour J. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Féculents au déjeuner, banane ou pain + miel 1 h avant. Dîner : riz ou pâtes + 30 g de protéines + légumes. Pas de restriction aujourd’hui.",
+      "care": "🩹 Routine nerf le matin. Fractionné sur le plat, foulée courte et relâchée ; > 3/10 → footing lent."
+    },
+    "2027-02-24": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "done": false,
+      "detail": "Pas de course : le lendemain de la séance du mardi, le tendon récupère. Option 30-40 min de vélo très facile. Dernière séance avant la course : demande au kiné un point sur le tendon et la fesse.",
+      "food": "Journée la plus légère de la semaine : protéines à chaque repas, grosse portion de légumes, féculents réduits. C’est le bon jour pour un léger déficit.",
+      "care": "🩹 Routine nerf matin et midi, lève-toi toutes les 30-45 min. Parle au kiné de la fesse."
+    },
+    "2027-02-25": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing facile · 7 km",
+      "done": false,
+      "detail": "7 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Protéines + légumes + féculents modérés, un fruit. Pas besoin de collation avant un footing de moins d’1 h.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-02-26": {
+      "tag": "Natation",
+      "kind": "swim",
+      "emoji": "🏊",
+      "title": "Natation technique · 1800 m",
+      "done": false,
+      "detail": "Séance souple : 300 m échauffement, 6 × 50 m éducatifs, 6 × 100 m crawl souple, 300 m pull-buoy, 300 m retour au calme.",
+      "food": "Journée légère : protéines + légumes au déjeuner, féculents modérés. Un skyr après la piscine si tu as faim.",
+      "care": "🩹 Routine nerf matin et midi. Le crawl ne charge ni le tendon ni la fesse."
+    },
+    "2027-02-27": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing court · 4 km très facile",
+      "done": false,
+      "detail": "4 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Footing court de veille de sortie longue, très facile (5:15-5:35/km), sans accélération. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj normal. Dîner avec une portion normale de féculents + protéines : demain, sortie longue. Pas de déficit aujourd’hui.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-02-28": {
+      "tag": "Sortie longue",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Sortie longue · 12 km",
+      "done": false,
+      "detail": "3 km à 5:10/km, 6 km à 3:53/km, 3 km retour au calme. Dernier test d’allure, une semaine avant le semi. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Petit-déj 2 h avant (pain + miel, banane), de l’eau pendant. Après : féculents + 30 g de protéines dans l’heure.",
+      "care": "🩹 Routine nerf avant de partir. Parcours plat, pas de côtes ; > 3/10 → raccourcis."
+    },
+    "2027-03-01": {
+      "tag": "Muscu",
+      "kind": "muscu",
+      "emoji": "🏋️",
+      "title": "Gainage + fessiers · 30 min",
+      "done": false,
+      "detail": "2 séries par exercice (hip thrust, montée sur marche basse, pont ischios tenu, dead bug, Pallof, planche Copenhague genou, bird dog). Pas de sauts, pas de soulevé de terre jambes tendues ni de fente profonde. Enregistre-la sur Strava. Semaine du semi : 2 séries, gainage surtout, charges légères. Rien de nouveau.",
+      "food": "Collagène (10-15 g) + kiwi 45 min avant. Au repas d’après : 30-40 g de protéines (poulet, œufs, skyr) + légumes, féculents modérés.",
+      "care": "🩹 Routine nerf matin et midi. Pas de fente profonde ni de soulevé jambes tendues."
+    },
+    "2027-03-02": {
+      "tag": "Vitesse",
+      "kind": "hard",
+      "emoji": "⚡",
+      "title": "3 × 1000 m allure semi · 8 km",
+      "done": false,
+      "detail": "2 km d’échauffement, 3 × 1000 m à 3:53/km, récup 1 min 30, 2 km retour au calme. Juste pour garder le rythme, tu dois finir frais. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Féculents au déjeuner, banane ou pain + miel 1 h avant. Dîner : riz ou pâtes + 30 g de protéines + légumes. Pas de restriction aujourd’hui.",
+      "care": "🩹 Routine nerf le matin. Fractionné sur le plat, foulée courte et relâchée ; > 3/10 → footing lent."
+    },
+    "2027-03-03": {
+      "tag": "Kiné",
+      "kind": "kine",
+      "emoji": "🩺",
+      "title": "Kiné · pas de course",
+      "done": false,
+      "detail": "Pas de course : le lendemain de la séance du mardi, le tendon récupère. Option 30-40 min de vélo très facile. Si possible, séance légère (pas de massage profond à 4 jours de la course).",
+      "food": "Journée la plus légère de la semaine : protéines à chaque repas, grosse portion de légumes, féculents réduits. C’est le bon jour pour un léger déficit.",
+      "care": "🩹 Routine nerf matin et midi, lève-toi toutes les 30-45 min. Parle au kiné de la fesse."
+    },
+    "2027-03-04": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Footing + 3 lignes droites · 6 km",
+      "done": false,
+      "detail": "6 km à 5:05-5:30/km sur le plat, pas courts : vise 170-175 pas/min. Avec 3 lignes droites de 80 m à la fin. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Protéines + légumes + féculents modérés, un fruit. Pas besoin de collation avant un footing de moins d’1 h.",
+      "care": "🩹 Routine nerf matin et midi. Footing sur le plat ; douleur à la fesse > 3/10 → marche."
+    },
+    "2027-03-05": {
+      "tag": "Repos",
+      "kind": "rest",
+      "emoji": "😴",
+      "title": "Repos (ou 800 m de nage souple)",
+      "done": false,
+      "detail": "Pas de vraie séance : repos complet, ou 20 min de nage très souple. Prépare ton dossard et tes affaires.",
+      "food": "Début de la charge en glucides : un peu plus de riz, pâtes, pain à chaque repas, moins de fibres et de gras le soir. Pas de déficit d’ici dimanche.",
+      "care": "🩹 Routine nerf matin et midi. Marche, pas de longue station assise."
+    },
+    "2027-03-06": {
+      "tag": "Footing",
+      "kind": "run",
+      "emoji": "🏃",
+      "title": "Décrassage · 4 km + 3 accélérations",
+      "done": false,
+      "detail": "4 km très faciles le matin, puis 3 accélérations de 15 s à allure semi. Jambes en l’air l’après-midi. Gêne au talon au lever ou sous la fesse > 3/10 → vélo ou natation à la place.",
+      "food": "Charge en glucides : ~8 g/kg (environ 500 g) sur la journée : riz, pâtes, pain, compote, jus. Dîner tôt : pâtes ou riz blanc, peu de fibres, peu de gras, pas d’alcool.",
+      "care": "🩹 Routine nerf le matin. Évite de rester debout ou assis trop longtemps."
+    },
+    "2027-03-07": {
+      "tag": "Semi de Paris",
+      "kind": "hard",
+      "emoji": "🏁",
+      "title": "Semi de Paris · objectif 1h22",
+      "done": false,
+      "detail": "Échauffement 10 min de trot + 3 lignes droites. Km 1-3 à 3:55-3:58 (le départ est encombré, ne slalome pas), puis 3:52-3:53/km. Au km 17, si tu te sens bien, accélère. Ne regarde pas le chrono au 10e km : regarde l’allure.",
+      "food": "Petit-déj 3 h avant : pain blanc + miel + banane + café, 500 ml d’eau. Un gel 15 min avant le départ et un vers le km 12 avec de l’eau. Après : féculents + protéines, et savoure.",
+      "care": "🩹 Routine nerf au réveil. Douleur > 3/10 en course → ralentis, le chrono ne vaut pas une blessure."
     }
   },
   "quotes": [
     "Chaque kilomètre facile d'aujourd'hui paie une seconde en mars.",
     "La régularité bat l'intensité. Coche la séance, pas l'exploit.",
-    "1h17, c'est 3:39 au kilo. Chaque séance t'en rapproche.",
+    "1h22, c'est 3:53 au kilo. Chaque séance t'en rapproche.",
     "Un tendon patient fait un coureur rapide.",
     "Le repos fait partie de l'entraînement : c'est là que tu progresses.",
-    "Tu as déjà couru 1h18. Il ne manque qu'une minute.",
+    "Tu as déjà couru 1h18. 1h22 en mars, c'est un objectif à ta portée.",
     "Les fessiers propulsent, le gainage transmet. Travaille les deux.",
     "Cours lentement les jours faciles pour courir vite les jours durs.",
-    "Personne ne voit les séances de novembre. Tout le monde verra le chrono de mars.",
+    "Personne ne voit les séances de janvier. Tout le monde verra le chrono de mars.",
     "Fais simple : la séance prévue, ni plus, ni moins.",
     "Le jour J, tu courras avec toutes ces matinées où tu y es allé quand même.",
     "Plus léger, plus rapide, plus fort : un repas, une séance, une nuit à la fois.",
@@ -739,125 +873,11 @@
     "Une bonne séance te laisse l'envie de la suivante.",
     "Bien dormir ce soir, c'est aussi s'entraîner.",
     "Pas besoin d'être motivé, juste d'être régulier.",
-    "Chaque 800 m en 2:54 rend le 3:39 un peu plus facile.",
+    "Chaque 1000 m en 3:53 rend le jour J un peu plus facile.",
     "Les jours sans envie comptent double.",
     "Tu ne cours pas contre le chrono, tu cours vers lui."
   ],
   "weeks": {
-    "2026-10-05": {
-      "target_km": null,
-      "done_km": 32.4,
-      "planned_km": {},
-      "daily_km": {
-        "2026-10-06": 10.5,
-        "2026-10-11": 21.9
-      },
-      "bike_km": 0,
-      "swim_m": 0
-    },
-    "2026-10-12": {
-      "target_km": 30,
-      "done_km": 31.1,
-      "planned_km": {},
-      "daily_km": {
-        "2026-10-14": 9,
-        "2026-10-15": 5,
-        "2026-10-16": 9,
-        "2026-10-17": 8
-      },
-      "bike_km": 27.5,
-      "swim_m": 0
-    },
-    "2026-10-19": {
-      "target_km": 34,
-      "done_km": 31,
-      "planned_km": {
-        "2026-10-20": 10,
-        "2026-10-25": 16,
-        "2026-10-23": 5
-      },
-      "daily_km": {
-        "2026-10-20": 10,
-        "2026-10-21": 0,
-        "2026-10-23": 5,
-        "2026-10-25": 16
-      },
-      "bike_km": 17.5,
-      "swim_m": 0
-    },
-    "2026-10-26": {
-      "target_km": 27,
-      "done_km": 23,
-      "planned_km": {
-        "2026-10-30": 8,
-        "2026-10-31": 6,
-        "2026-11-01": 13
-      },
-      "daily_km": {
-        "2026-11-01": 23
-      },
-      "bike_km": 0,
-      "swim_m": 0
-    },
-    "2026-11-02": {
-      "target_km": 27,
-      "done_km": 38,
-      "planned_km": {
-        "2026-11-03": 7,
-        "2026-11-05": 7,
-        "2026-11-08": 13
-      },
-      "daily_km": {
-        "2026-11-02": 0,
-        "2026-11-07": 18,
-        "2026-11-08": 20
-      },
-      "bike_km": 9,
-      "swim_m": 0
-    },
-    "2026-11-09": {
-      "target_km": 34,
-      "done_km": 29.5,
-      "planned_km": {
-        "2026-11-11": 10,
-        "2026-11-15": 6
-      },
-      "daily_km": {
-        "2026-11-09": 7,
-        "2026-11-11": 9.2,
-        "2026-11-13": 3,
-        "2026-11-14": 10.3
-      },
-      "bike_km": 21.6,
-      "swim_m": 0
-    },
-    "2026-11-16": {
-      "target_km": 33,
-      "done_km": 39.2,
-      "planned_km": {},
-      "daily_km": {
-        "2026-11-16": 12.5,
-        "2026-11-18": 6.7,
-        "2026-11-21": 20
-      },
-      "bike_km": 27.3,
-      "swim_m": 0
-    },
-    "2026-11-23": {
-      "target_km": 40,
-      "done_km": 15.8,
-      "planned_km": {
-        "2026-11-24": 10,
-        "2026-11-28": 5,
-        "2026-11-29": 17
-      },
-      "daily_km": {
-        "2026-11-24": 10,
-        "2026-11-25": 5.8
-      },
-      "bike_km": 0,
-      "swim_m": 0
-    },
     "2026-11-30": {
       "target_km": 30,
       "done_km": 32.6,
@@ -886,6 +906,156 @@
         "2026-12-09": 0,
         "2026-12-10": 8
       },
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2026-12-14": {
+      "target_km": 20,
+      "done_km": 0,
+      "planned_km": {
+        "2026-12-17": 8,
+        "2026-12-20": 12
+      },
+      "daily_km": {},
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2026-12-21": {
+      "target_km": 14,
+      "done_km": 0,
+      "planned_km": {
+        "2026-12-24": 6,
+        "2026-12-27": 8
+      },
+      "daily_km": {},
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2026-12-28": {
+      "target_km": 23,
+      "done_km": 0,
+      "planned_km": {
+        "2026-12-29": 7,
+        "2026-12-31": 6,
+        "2027-01-03": 10
+      },
+      "daily_km": {},
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2027-01-04": {
+      "target_km": 27,
+      "done_km": 0,
+      "planned_km": {
+        "2027-01-05": 8,
+        "2027-01-07": 7,
+        "2027-01-10": 12
+      },
+      "daily_km": {},
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2027-01-11": {
+      "target_km": 31,
+      "done_km": 0,
+      "planned_km": {
+        "2027-01-12": 9,
+        "2027-01-14": 6,
+        "2027-01-16": 4,
+        "2027-01-17": 12
+      },
+      "daily_km": {},
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2027-01-18": {
+      "target_km": 34,
+      "done_km": 0,
+      "planned_km": {
+        "2027-01-19": 10,
+        "2027-01-21": 7,
+        "2027-01-23": 4,
+        "2027-01-24": 13
+      },
+      "daily_km": {},
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2027-01-25": {
+      "target_km": 30,
+      "done_km": 0,
+      "planned_km": {
+        "2027-01-26": 9,
+        "2027-01-28": 6,
+        "2027-01-30": 4,
+        "2027-01-31": 11
+      },
+      "daily_km": {},
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2027-02-01": {
+      "target_km": 37,
+      "done_km": 0,
+      "planned_km": {
+        "2027-02-02": 11,
+        "2027-02-04": 8,
+        "2027-02-06": 4,
+        "2027-02-07": 14
+      },
+      "daily_km": {},
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2027-02-08": {
+      "target_km": 40,
+      "done_km": 0,
+      "planned_km": {
+        "2027-02-09": 12,
+        "2027-02-11": 8,
+        "2027-02-13": 5,
+        "2027-02-14": 15
+      },
+      "daily_km": {},
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2027-02-15": {
+      "target_km": 42,
+      "done_km": 0,
+      "planned_km": {
+        "2027-02-16": 11,
+        "2027-02-18": 8,
+        "2027-02-20": 5,
+        "2027-02-21": 18
+      },
+      "daily_km": {},
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2027-02-22": {
+      "target_km": 35,
+      "done_km": 0,
+      "planned_km": {
+        "2027-02-23": 12,
+        "2027-02-25": 7,
+        "2027-02-27": 4,
+        "2027-02-28": 12
+      },
+      "daily_km": {},
+      "bike_km": 0,
+      "swim_m": 0
+    },
+    "2027-03-01": {
+      "target_km": 39.1,
+      "done_km": 0,
+      "planned_km": {
+        "2027-03-02": 8,
+        "2027-03-04": 6,
+        "2027-03-06": 4,
+        "2027-03-07": 21.1
+      },
+      "daily_km": {},
       "bike_km": 0,
       "swim_m": 0
     }
